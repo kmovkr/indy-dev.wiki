@@ -2,7 +2,7 @@
 # Source  
 https://medium.com/@kctheservant/exploring-hyperledger-indy-through-indy-dev-example-10075d2547ae
 
-
+```
 INFO:__main__:Getting started -> started
 INFO:__main__:Open Pool Ledger: pool1
 INFO:__main__:==============================
@@ -270,3 +270,4 @@ INFO:__main__:"Thrift" -> Close and Delete wallet
 INFO:__main__:"Alice" -> Close and Delete wallet
 INFO:__main__:Close and Delete pool
 INFO:__main__:Getting started -> done
+```
